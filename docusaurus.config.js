@@ -10,25 +10,20 @@ import { themes as prismThemes } from "prism-react-renderer";
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: "My Site",
+  title: "Internships 2025",
   tagline: "Dinosaurs are cool",
   favicon: "img/favicon.ico",
+
+  url: "https://internships2025.netlify.app", // tu dominio (o el de Netlify)
+  baseUrl: "/",
+
+  organizationName: "internships2025", // tu usuario/org de GitHub o Netlify
+  projectName: "internships2025", // nombre del repo/proyecto
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
-
-  // Set the production url of your site here
-  url: "https://your-docusaurus-site.example.com",
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/",
-
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: "facebook", // Usually your GitHub org/user name.
-  projectName: "docusaurus", // Usually your repo name.
 
   onBrokenLinks: "throw",
 
@@ -83,7 +78,7 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: "Internships",
+        title: "Internships 2025",
         logo: {
           alt: "My Site Logo",
           src: "img/logo.svg",
@@ -110,7 +105,7 @@ const config = {
             items: [
               {
                 label: "Inicio",
-                to: "/docs/internships",
+                to: "/docs/intro",
               },
             ],
           },
@@ -143,12 +138,6 @@ const config = {
         darkTheme: prismThemes.dracula,
       },
     }),
-};
-
-module.exports = {
-  url: "https://docusaurus-2.netlify.app", // Url to your site with no trailing slash
-  baseUrl: "/", // Base directory of your site relative to your repo
-  // ...
 };
 
 export default config;
